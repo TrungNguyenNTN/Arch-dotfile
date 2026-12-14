@@ -365,8 +365,8 @@ binds {
     Mod+Shift+Slash { show-hotkey-overlay; }
 
     // Suggested binds for running programs: terminal, app launcher, screen locker.
-    Mod+T hotkey-overlay-title="Open a Terminal: kitty" { spawn "foot"; }
-	Mod+Return hotkey-overlay-title="Open a Terminal: kgx" { spawn "kgx"; }
+    Mod+T hotkey-overlay-title="Open a Terminal: Foot" { spawn "foot"; }
+	Mod+Return hotkey-overlay-title="Open a Terminal: GNOME Console" { spawn "kgx"; }
     Mod+B hotkey-overlay-title="Open a Browser: firefox" { spawn "firefox"; }
     Mod+E hotkey-overlay-title="Open a File Manager: Nautilus" { spawn "nautilus"; }
     
